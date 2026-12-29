@@ -4,7 +4,7 @@
 # pylint: disable=C8101
 {
     "name": "Insurance Provider",
-    "version": "14.0.1.2.0",
+    "version": "14.0.1.2.1",
     "website": "https://simetri-sinergi.id",
     "author": "PT. Simetri Sinergi Indonesia, OpenSynergy Indonesia",
     "contributors": [
