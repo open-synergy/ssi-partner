@@ -1,8 +1,7 @@
 # Create Contact
 
-> **Module:** ssi_partner_company_capital\
-> **Extends:** res.partner (Odoo core Contacts) — no base Instruksi Kerja exists for this
-> model
+> **Module:** `ssi_partner_company_capital`\
+> **Extends:** `ssi_partner` — model `res.partner`, aksi `01-create`
 
 ## Additional Fields
 
