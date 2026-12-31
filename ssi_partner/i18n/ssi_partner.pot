@@ -14,6 +14,39 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: ssi_partner
+#: code:addons/ssi_partner/models/res_partner.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Link Child\n"
+"Database ID: %s\n"
+"Problem: A contact cannot be linked as its own child\n"
+"Solution: Choose a different contact as child\n"
+msgstr ""
+
+#. module: ssi_partner
+#: code:addons/ssi_partner/models/res_partner.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Set %s\n"
+"Database ID: %s\n"
+"Problem: A contact cannot be set as its own %s\n"
+"Solution: Choose a different contact\n"
+msgstr ""
+
+#. module: ssi_partner
+#: code:addons/ssi_partner/models/res_partner.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Set Children\n"
+"Database ID: %s\n"
+"Problem: A contact cannot be added to its own children\n"
+"Solution: Remove this contact from its own children list\n"
+msgstr ""
+
+#. module: ssi_partner
 #: model:ir.model.fields.selection,name:ssi_partner.selection__res_partner__blood_type__ab
 msgid "AB"
 msgstr ""
