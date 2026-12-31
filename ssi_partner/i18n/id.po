@@ -7,12 +7,46 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-partner-14/"
+"ssi_partner/id/>\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"Language: id\n"
+
+#. module: ssi_partner
+#: code:addons/ssi_partner/models/res_partner.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Link Child\n"
+"Database ID: %s\n"
+"Problem: A contact cannot be linked as its own child\n"
+"Solution: Choose a different contact as child\n"
+msgstr ""
+
+#. module: ssi_partner
+#: code:addons/ssi_partner/models/res_partner.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Set %s\n"
+"Database ID: %s\n"
+"Problem: A contact cannot be set as its own %s\n"
+"Solution: Choose a different contact\n"
+msgstr ""
+
+#. module: ssi_partner
+#: code:addons/ssi_partner/models/res_partner.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Set Children\n"
+"Database ID: %s\n"
+"Problem: A contact cannot be added to its own children\n"
+"Solution: Remove this contact from its own children list\n"
+msgstr ""
 
 #. module: ssi_partner
 #: model:ir.model.fields.selection,name:ssi_partner.selection__res_partner__blood_type__ab
@@ -457,8 +491,8 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_partner.field_res_partner__type
 #: model:ir.model.fields,help:ssi_partner.field_res_users__type
 msgid ""
-"Invoice & Delivery addresses are used in sales orders. Private addresses are"
-" only visible by authorized users."
+"Invoice & Delivery addresses are used in sales orders. Private addresses are "
+"only visible by authorized users."
 msgstr ""
 
 #. module: ssi_partner
@@ -836,8 +870,8 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_partner.field_res_partner__spouse_id
 #: model:ir.model.fields,help:ssi_partner.field_res_users__spouse_id
 msgid ""
-"Spouse of this contact, linked as a partner record. Only individual contacts"
-" can be selected. This does not replace or synchronize with Spouse Complete "
+"Spouse of this contact, linked as a partner record. Only individual contacts "
+"can be selected. This does not replace or synchronize with Spouse Complete "
 "Name/Spouse Birthdate."
 msgstr ""
 
