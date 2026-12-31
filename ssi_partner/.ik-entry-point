@@ -1,0 +1,2 @@
+res.partner -- ssi_partner is the shared SSI base for contacts, so it is the single entry point of the res.partner Work Instructions.
+res.partner.bank -- ssi_partner owns the Bank Accounts menu and its configurator group, so it is the entry point of the res.partner.bank Work Instructions.

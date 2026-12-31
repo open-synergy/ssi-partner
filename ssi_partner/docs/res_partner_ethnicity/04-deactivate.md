@@ -1,6 +1,6 @@
 # Deactivate Ethnicity
 
-> **Module:** ssi_partner\
+> **Module:** `ssi_partner`\
 > **Model:** `res_partner_ethnicity`\
 > **Menu:** Contacts > Configuration > Ethnicity\
 > **Actor:** user in group `Ethnicity`\

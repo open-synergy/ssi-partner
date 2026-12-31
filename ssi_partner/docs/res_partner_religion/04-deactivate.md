@@ -1,6 +1,6 @@
 # Deactivate Religion
 
-> **Module:** ssi_partner\
+> **Module:** `ssi_partner`\
 > **Model:** `res_partner_religion`\
 > **Menu:** Contacts > Configuration > Religion\
 > **Actor:** user in group `Religion`\

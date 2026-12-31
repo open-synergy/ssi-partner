@@ -33,6 +33,14 @@
                 type="text/javascript"
                 src="/ssi_partner/static/tests/tours/partner_contact_group_tour.js"
             />
+        <script
+                type="text/javascript"
+                src="/ssi_partner/static/tests/tours/res_partner_tour.js"
+            />
+        <script
+                type="text/javascript"
+                src="/ssi_partner/static/tests/tours/res_partner_bank_tour.js"
+            />
     </xpath>
 </template>
 </odoo>

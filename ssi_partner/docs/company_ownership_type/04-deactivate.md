@@ -1,6 +1,6 @@
 # Deactivate Company Ownership Type
 
-> **Module:** ssi_partner\
+> **Module:** `ssi_partner`\
 > **Model:** `company_ownership_type`\
 > **Menu:** Contacts > Configuration > Ownership Types\
 > **Actor:** user in group `Ownership Type`\

@@ -157,28 +157,36 @@ class ResPartner(models.Model):
             ):
                 related = record[field_name]
                 if related and related.id == record.id:
-                    error_message = """
+                    error_message = (
+                        _(
+                            """
 Context: Set %s
 Database ID: %s
 Problem: A contact cannot be set as its own %s
 Solution: Choose a different contact
-""" % (
-                        field_label,
-                        record.id,
-                        field_label.lower(),
+"""
+                        )
+                        % (
+                            field_label,
+                            record.id,
+                            field_label.lower(),
+                        )
                     )
-                    raise ValidationError(_(error_message))
+                    raise ValidationError(error_message)
 
             if record.id in record.children_ids.ids:
-                error_message = """
+                error_message = (
+                    _(
+                        """
 Context: Set Children
 Database ID: %s
 Problem: A contact cannot be added to its own children
 Solution: Remove this contact from its own children list
-""" % (
-                    record.id,
+"""
+                    )
+                    % (record.id,)
                 )
-                raise ValidationError(_(error_message))
+                raise ValidationError(error_message)
 
     def _sync_parent_to_children(self, old_father, old_mother):
         """Keep father_id/mother_id in sync with the parent's children_ids.
@@ -251,15 +259,18 @@ Solution: Remove this contact from its own children list
         child.ensure_one()
 
         if child == self:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Context: Link Child
 Database ID: %s
 Problem: A contact cannot be linked as its own child
 Solution: Choose a different contact as child
-""" % (
-                self.id,
+"""
+                )
+                % (self.id,)
             )
-            raise ValidationError(_(error_message))
+            raise ValidationError(error_message)
 
         if relationship == "father":
             if not child.father_id:
