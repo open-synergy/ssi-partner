@@ -1,6 +1,6 @@
 # Approve Partner Evaluation
 
-> **Module:** ssi_partner_evaluation
+> **Module:** `ssi_partner_evaluation`
 >
 > **Model:** `partner_evaluation`
 >
