@@ -20,7 +20,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [ssi_insurance_provider](ssi_insurance_provider/) | 14.0.1.2.1 |  | Insurance Provider
 [ssi_partner](ssi_partner/) | 14.0.1.17.2 |  | Partner App
-[ssi_partner_company_capital](ssi_partner_company_capital/) | 14.0.1.2.1 |  | Company Capital Information
+[ssi_partner_company_capital](ssi_partner_company_capital/) | 14.0.1.2.2 |  | Company Capital Information
 [ssi_partner_creditor_debitor](ssi_partner_creditor_debitor/) | 14.0.1.1.2 |  | Partner Creditor and Debitor Information
 [ssi_partner_data_privacy_consent](ssi_partner_data_privacy_consent/) | 14.0.1.1.2 |  | Partner Data Privacy Consent
 [ssi_partner_education_level](ssi_partner_education_level/) | 14.0.1.3.1 |  | Partner Education Level
