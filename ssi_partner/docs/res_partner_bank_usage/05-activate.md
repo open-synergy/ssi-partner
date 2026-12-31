@@ -1,6 +1,6 @@
 # Activate Bank Account Usage
 
-> **Module:** ssi_partner\
+> **Module:** `ssi_partner`\
 > **Model:** `res_partner_bank_usage`\
 > **Menu:** Contacts > Configuration > Bank Account Usage\
 > **Actor:** user in group `Bank Account Usage`\

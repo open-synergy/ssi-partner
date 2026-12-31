@@ -11,6 +11,7 @@ Work Instruction
 ================
 
 * `Contact <docs/res_partner/index.html>`_
+* `Bank Account <docs/res_partner_bank/index.html>`_
 * `Contact Group <docs/partner_contact_group/index.html>`_
 * `Company Entity Type <docs/company_entity_type/index.html>`_
 * `Company Ownership Type <docs/company_ownership_type/index.html>`_

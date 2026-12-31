@@ -1,6 +1,6 @@
 # Deactivate Company Entity Type
 
-> **Module:** ssi_partner\
+> **Module:** `ssi_partner`\
 > **Model:** `company_entity_type`\
 > **Menu:** Contacts > Configuration > Entity Types\
 > **Actor:** user in group `Entity Type`\

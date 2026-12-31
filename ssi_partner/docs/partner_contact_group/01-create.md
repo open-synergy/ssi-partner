@@ -1,6 +1,6 @@
 # Create Contact Group
 
-> **Module:** ssi_partner\
+> **Module:** `ssi_partner`\
 > **Model:** `partner_contact_group`\
 > **Menu:** Contacts > Configuration > Contact Groups\
 > **Actor:** user in group `Partner Contact Groups`\
