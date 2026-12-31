@@ -1,8 +1,8 @@
 # Evaluate Partner
 
-> **Module:** ssi_partner_evaluation
+> **Module:** `ssi_partner_evaluation`
 >
-> **Extends:** base — model `res.partner`
+> **Extends:** `ssi_partner` — model `res.partner`
 >
 > **Model:** `evaluate_partner`
 >

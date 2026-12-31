@@ -1,6 +1,6 @@
 # Confirm Partner Batch Evaluation
 
-> **Module:** ssi_partner_evaluation
+> **Module:** `ssi_partner_evaluation`
 >
 > **Model:** `partner_batch_evaluation`
 >

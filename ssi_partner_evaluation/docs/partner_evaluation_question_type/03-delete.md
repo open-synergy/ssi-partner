@@ -1,6 +1,6 @@
 # Delete Partner Evaluation Question Type
 
-> **Module:** ssi_partner_evaluation
+> **Module:** `ssi_partner_evaluation`
 >
 > **Model:** `partner_evaluation_question_type`
 >

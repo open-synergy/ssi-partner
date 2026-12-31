@@ -1,6 +1,6 @@
 # Create Partner Evaluation Value Set
 
-> **Module:** ssi_partner_evaluation
+> **Module:** `ssi_partner_evaluation`
 >
 > **Model:** `partner_evaluation_value_set`
 >
