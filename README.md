@@ -18,7 +18,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_insurance_provider](ssi_insurance_provider/) | 14.0.1.2.1 |  | Insurance Provider
+[ssi_insurance_provider](ssi_insurance_provider/) | 14.0.1.2.2 |  | Insurance Provider
 [ssi_partner](ssi_partner/) | 14.0.1.17.3 |  | Partner App
 [ssi_partner_company_capital](ssi_partner_company_capital/) | 14.0.1.2.2 |  | Company Capital Information
 [ssi_partner_creditor_debitor](ssi_partner_creditor_debitor/) | 14.0.1.1.3 |  | Partner Creditor and Debitor Information
