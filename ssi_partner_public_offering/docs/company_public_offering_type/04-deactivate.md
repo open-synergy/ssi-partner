@@ -1,6 +1,6 @@
 # Deactivate Company Public Offering Type
 
-> **Module:** ssi_partner_public_offering\
+> **Module:** `ssi_partner_public_offering`\
 > **Model:** `company_public_offering_type`\
 > **Menu:** Contacts > Configuration > Public Offering Types\
 > **Actor:** user in group `Public Offering Types`\
