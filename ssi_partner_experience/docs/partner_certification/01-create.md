@@ -1,6 +1,6 @@
 # Create Certification
 
-> **Module:** ssi_partner_experience\
+> **Module:** `ssi_partner_experience`\
 > **Model:** `partner.certification`\
 > **Menu:** Contacts > Configuration > Experiences > Certifications\
 > **Actor:** user in group `Contact's Certification Experience`
