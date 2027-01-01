@@ -1,6 +1,6 @@
 # Activate Partner ID Number
 
-> **Module:** ssi_partner_identification\
+> **Module:** `ssi_partner_identification`\
 > **Model:** `res.partner.id_number`\
 > **Menu:** Contacts > Configuration > Identities > ID Numbers\
 > **Actor:** user in group `Partner ID Numbers`\

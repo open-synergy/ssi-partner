@@ -1,6 +1,6 @@
 # Deactivate Partner ID Category
 
-> **Module:** ssi_partner_identification\
+> **Module:** `ssi_partner_identification`\
 > **Model:** `res.partner.id_category`\
 > **Menu:** Contacts > Configuration > Identities > ID Categories\
 > **Actor:** user in group `Partner ID Categories`\
