@@ -1,6 +1,6 @@
 # Create Contact
 
-> **Module:** ssi_partner_public_offering\
+> **Module:** `ssi_partner_public_offering`\
 > **Extends:** ssi_partner — model `res.partner`, aksi `01-create`
 
 ## Additional Fields
