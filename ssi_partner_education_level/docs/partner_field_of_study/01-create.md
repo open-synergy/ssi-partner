@@ -1,6 +1,6 @@
 # Create Field of Study
 
-> **Module:** ssi_partner_education_level\
+> **Module:** `ssi_partner_education_level`\
 > **Model:** `partner.field_of_study`\
 > **Menu:** Contacts > Configuration > Education Levels > Field of Study\
 > **Actor:** user in group `Field Of Study`

@@ -1,6 +1,6 @@
 # Create Formal Education Level
 
-> **Module:** ssi_partner_education_level\
+> **Module:** `ssi_partner_education_level`\
 > **Model:** `partner.formal_education_level`\
 > **Menu:** Contacts > Configuration > Education Levels > Education Level\
 > **Actor:** user in group `Formal Education Level`
