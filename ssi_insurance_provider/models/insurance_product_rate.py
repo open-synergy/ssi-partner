@@ -3,6 +3,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
 from odoo import api, fields, models
+from odoo.osv import expression
 
 
 class InsuranceProductRate(models.Model):
@@ -48,6 +49,54 @@ class InsuranceProductRate(models.Model):
         string="Cap Amount",
         help="Maximum amount cap for this rate.",
     )
+
+    def name_get(self):
+        """Override to identify a rate by its product and effective date.
+
+        The model has no ``name`` field, so the default display name would
+        be the technical model name followed by the record id.
+
+        :return: list of ``(id, "<product> - <effective date>")`` tuples
+        """
+        result = []
+        for record in self:
+            name = "%s - %s" % (
+                record.insurance_product_id.name or "/",
+                fields.Date.to_string(record.effective_date) or "",
+            )
+            result.append((record.id, name))
+        return result
+
+    @api.model
+    def _name_search(
+        self, name, args=None, operator="ilike", limit=100, name_get_uid=None
+    ):
+        """Override to search rates by insurance product name.
+
+        An empty ``name`` or a negative operator is left to the standard
+        implementation.
+
+        :param name: text typed by the user
+        :param args: additional search domain
+        :param operator: domain operator used to match ``name``
+        :param limit: maximum number of records to return
+        :param name_get_uid: user used for the access rights check
+        :return: ids of the matching records
+        """
+        if not name or operator in expression.NEGATIVE_TERM_OPERATORS:
+            return super()._name_search(
+                name,
+                args=args,
+                operator=operator,
+                limit=limit,
+                name_get_uid=name_get_uid,
+            )
+        domain = [("insurance_product_id.name", operator, name)]
+        return self._search(
+            expression.AND([domain, args or []]),
+            limit=limit,
+            access_rights_uid=name_get_uid,
+        )
 
     @api.depends("employer_rate", "employee_rate")
     def _compute_total_rate(self):

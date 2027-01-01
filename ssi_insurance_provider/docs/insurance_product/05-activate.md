@@ -1,6 +1,6 @@
 # Activate Insurance Product
 
-> **Module:** ssi_insurance_provider\
+> **Module:** `ssi_insurance_provider`\
 > **Model:** `insurance_product`\
 > **Menu:** Contacts > Configuration > Insurance Provider > Products\
 > **Actor:** user in group `Insurance Product`\
