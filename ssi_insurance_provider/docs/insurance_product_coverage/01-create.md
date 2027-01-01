@@ -1,6 +1,6 @@
 # Create Insurance Product Coverage
 
-> **Module:** ssi_insurance_provider\
+> **Module:** `ssi_insurance_provider`\
 > **Model:** `insurance_product_coverage`\
 > **Menu:** Contacts > Configuration > Insurance Provider > Coverages\
 > **Actor:** user in group `Insurance Product Coverage`\
