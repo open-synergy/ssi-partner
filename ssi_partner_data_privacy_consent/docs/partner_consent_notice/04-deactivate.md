@@ -1,6 +1,6 @@
 # Deactivate Privacy Notice
 
-> **Module:** ssi_partner_data_privacy_consent\
+> **Module:** `ssi_partner_data_privacy_consent`\
 > **Model:** `partner_consent_notice`\
 > **Menu:** Contacts > Configuration > Data Privacy > Privacy Notice\
 > **Actor:** user in group `Partner Consent Privacy Notice`\

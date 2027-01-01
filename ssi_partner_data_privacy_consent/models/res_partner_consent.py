@@ -2,8 +2,9 @@
 # Copyright 2026 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import _, fields, models
+from odoo import _, api, fields, models
 from odoo.exceptions import UserError
+from odoo.osv import expression
 
 
 class ResPartnerConsent(models.Model):
@@ -85,6 +86,58 @@ class ResPartnerConsent(models.Model):
         string="Note",
         help="Free-text note about this consent event.",
     )
+
+    def name_get(self):
+        """Override to identify a consent by its partner and purpose.
+
+        The model has no ``name`` field, so the default display name would
+        be the technical model name followed by the record id.
+
+        :return: list of ``(id, "<partner> - <purpose>")`` tuples
+        """
+        result = []
+        for record in self:
+            name = "%s - %s" % (
+                record.partner_id.name or "/",
+                record.purpose_id.name or "",
+            )
+            result.append((record.id, name))
+        return result
+
+    @api.model
+    def _name_search(
+        self, name, args=None, operator="ilike", limit=100, name_get_uid=None
+    ):
+        """Override to search consents by partner or purpose name.
+
+        An empty ``name`` or a negative operator is left to the standard
+        implementation.
+
+        :param name: text typed by the user
+        :param args: additional search domain
+        :param operator: domain operator used to match ``name``
+        :param limit: maximum number of records to return
+        :param name_get_uid: user used for the access rights check
+        :return: ids of the matching records
+        """
+        if not name or operator in expression.NEGATIVE_TERM_OPERATORS:
+            return super()._name_search(
+                name,
+                args=args,
+                operator=operator,
+                limit=limit,
+                name_get_uid=name_get_uid,
+            )
+        domain = [
+            "|",
+            ("partner_id.name", operator, name),
+            ("purpose_id.name", operator, name),
+        ]
+        return self._search(
+            expression.AND([domain, args or []]),
+            limit=limit,
+            access_rights_uid=name_get_uid,
+        )
 
     def write(self, vals):
         """Block modification of consent records by non-superuser calls.

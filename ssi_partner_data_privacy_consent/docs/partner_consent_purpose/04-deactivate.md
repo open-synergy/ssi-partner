@@ -1,6 +1,6 @@
 # Deactivate Consent Purpose
 
-> **Module:** ssi_partner_data_privacy_consent\
+> **Module:** `ssi_partner_data_privacy_consent`\
 > **Model:** `partner_consent_purpose`\
 > **Menu:** Contacts > Configuration > Data Privacy > Consent Purpose\
 > **Actor:** user in group `Partner Consent Purpose`\
