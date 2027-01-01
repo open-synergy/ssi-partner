@@ -1,6 +1,6 @@
 # Create Contact
 
-> **Module:** ssi_partner_language\
+> **Module:** `ssi_partner_language`\
 > **Extends:** ssi_partner — model `res.partner`, aksi `01-create`
 
 ## Additional Fields
