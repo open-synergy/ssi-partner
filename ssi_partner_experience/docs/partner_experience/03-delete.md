@@ -1,6 +1,6 @@
 # Delete Professional Experience
 
-> **Module:** ssi_partner_experience\
+> **Module:** `ssi_partner_experience`\
 > **Model:** `partner.experience`\
 > **Menu:** Contacts > Configuration > Experiences > Professional Experiences\
 > **Actor:** user in group `Contact's Professional Experience`\

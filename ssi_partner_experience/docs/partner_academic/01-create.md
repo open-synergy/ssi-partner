@@ -1,6 +1,6 @@
 # Create Academic Experience
 
-> **Module:** ssi_partner_experience\
+> **Module:** `ssi_partner_experience`\
 > **Model:** `partner.academic`\
 > **Menu:** Contacts > Configuration > Experiences > Academic Experiences\
 > **Actor:** user in group `Contact's Academic Experience`
